@@ -76,7 +76,7 @@ diff-hdx is part of the **differentiable biophysics** ecosystem:
   title   = {diff-hdx: Differentiable HDX-MS prediction in JAX},
   year    = {2026},
   url     = {https://github.com/elkins-lab/diff-hdx},
-  version = {0.1.2}
+  version = {0.1.3}
 }
 ```
 
