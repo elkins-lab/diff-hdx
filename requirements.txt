@@ -1,4 +1,5 @@
 jax
 jaxlib
 numpy
+numpy>=2.3.2; python_version >= '3.14'
 biotite
